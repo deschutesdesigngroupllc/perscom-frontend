@@ -18,9 +18,15 @@ Docs: [docs.perscom.io](https://docs.perscom.io)
 - **[Headless UI](https://headlessui.com)** + **[Heroicons](https://heroicons.com)**
 - **Inter** + **JetBrains Mono** via `next/font/google` — same type stack as the docs
 
+## Requirements
+
+- Node.js 20.9 or later (required by Next.js 16)
+- npm
+
 ## Getting started
 
 ```bash
+cp .env.example .env.local
 npm install
 npm run dev
 ```
@@ -31,7 +37,14 @@ Open [http://localhost:3000](http://localhost:3000).
 npm run build   # production build
 npm run start   # serve the production build
 npm run lint    # eslint
+npm run format  # prettier
 ```
+
+## Configuration
+
+| Variable           | Description                                                                                          |
+| ------------------ | ---------------------------------------------------------------------------------------------------- |
+| `SLACK_INVITE_URL` | Slack workspace invite link. `/slack` redirects here; it returns a 503 when the variable is not set. |
 
 ## Project layout
 
@@ -101,6 +114,12 @@ This site is designed to deploy to **[Vercel](https://vercel.com)** with zero co
 
 The product itself (the Laravel app) is open-source and self-hostable on **Railway** — see [deschutesdesigngroupllc/perscom-app](https://github.com/deschutesdesigngroupllc/perscom-app).
 
+## Support
+
+- Deschutes Design Group: [deschutesdesigngroup.com](https://deschutesdesigngroup.com)
+- PERSCOM: [perscom.io](https://perscom.io)
+- Documentation: [docs.perscom.io](https://docs.perscom.io)
+
 ## License
 
-© Deschutes Design Group LLC. All rights reserved.
+Released under the MIT License. Copyright (c) Deschutes Design Group LLC. See [LICENSE.md](LICENSE.md).
